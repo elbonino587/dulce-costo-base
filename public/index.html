@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+
+    <!-- PWA: pantalla completa sin barra del navegador -->
+    <meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1, maximum-scale=5, viewport-fit=cover" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta name="apple-mobile-web-app-title" content="Dulce Costo" />
+
+    <!-- Colores de tema -->
+    <meta name="theme-color" content="#f4a0b0" />
+    <meta name="msapplication-TileColor" content="#f4a0b0" />
+    <meta name="msapplication-TileImage" content="/icon-192.png" />
+
+    <!-- SEO / descripción -->
+    <meta name="description" content="Dulce Costo - Calculadora de costos para repostería y emprendimientos gastronómicos" />
+
+    <!-- Íconos iOS (Apple Touch Icons) -->
+    <link rel="apple-touch-icon" href="/icon-180.png" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/icon-180.png" />
+    <link rel="apple-touch-icon" sizes="152x152" href="/icon-152.png" />
+    <link rel="apple-touch-icon" sizes="120x120" href="/icon-120.png" />
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" sizes="32x32" href="/icon-192.png" />
+    <link rel="shortcut icon" href="/favicon.ico" />
+
+    <!-- Manifest PWA -->
+    <link rel="manifest" href="/manifest.json" />
+
+    <!-- Seguridad -->
+    <meta http-equiv="X-Content-Type-Options" content="nosniff" />
+
+    <!-- Estilos base para evitar flash blanco -->
+    <style>
+      html, body { margin: 0; padding: 0; background-color: #fdf0ec; }
+      /* Safe area para iPhone con notch */
+      body { padding-top: env(safe-area-inset-top); padding-bottom: env(safe-area-inset-bottom); }
+    </style>
+
+    <title>Dulce Costo</title>
+  </head>
+  <body>
+    <noscript>Esta aplicación requiere JavaScript para funcionar.</noscript>
+    <div id="root"></div>
+  </body>
+</html>
